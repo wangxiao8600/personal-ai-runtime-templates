@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use Personal AI Runtime Templates, please cite it using the metadata in this file."
+title: "Personal AI Runtime Templates"
+version: "0.1.0"
+date-released: "2026-06-10"
+authors:
+  - family-names: "Wang"
+    given-names: "Xiao"
+    website: "https://oathai.io/author"
+abstract: >-
+  Personal AI Runtime Templates is a starter template pack for building
+  a local AI-assisted working environment with behavior guidance, project
+  memory, bounded task execution, and a discussion-execution-review loop.
+keywords:
+  - "AI workspace"
+  - "AI runtime"
+  - "human-AI collaboration"
+  - "agent instructions"
+  - "project memory"
+  - "review loop"
+  - "OathAI"
+repository-code: "https://github.com/wangxiao8600/personal-ai-runtime-templates"
+license: "CC-BY-SA-4.0"
+

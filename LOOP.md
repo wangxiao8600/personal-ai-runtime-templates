@@ -1,11 +1,13 @@
 # LOOP.md
 
-Template: Personal AI Runtime / discussion-execution-review loop  
-Template author: Wang Xiao  
-Website: https://oathai.io  
-Workspace owner field: [Your name or project owner]  
-Project: [Project name]  
-Status: starter template  
+Template: Personal AI Runtime / discussion-execution-review loop
+Template pack version: v0.1.0
+Release date: 2026-06-10
+Template author: Wang Xiao
+Website: https://oathai.io
+Workspace owner field: [Your name or project owner]
+Project: [Project name]
+Status: starter template
 License suggestion: CC BY-SA 4.0 for this template text, unless your project uses another license.
 
 ---

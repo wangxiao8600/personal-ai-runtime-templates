@@ -2,9 +2,11 @@
 
 Starter templates for building a personal AI runtime workspace.
 
-Author: Wang Xiao  
-Website: https://oathai.io  
-Status: public starter template pack
+- Author: Wang Xiao
+- Website: https://oathai.io
+- Current release: v0.1.0
+- Release date: 2026-06-10
+- Status: public starter template pack
 
 ## What This Is
 
@@ -73,3 +75,8 @@ https://oathai.io
 
 Template text is released under CC BY-SA 4.0. See `LICENSE`.
 
+## Citation
+
+If you cite or reuse this template pack, use:
+
+> Wang Xiao, *Personal AI Runtime Templates v0.1.0*, 2026, https://github.com/wangxiao8600/personal-ai-runtime-templates.
