@@ -8,6 +8,8 @@ Starter templates for building a personal AI runtime workspace.
 - Release date: 2026-06-10
 - Status: public starter template pack
 
+> **Open to everyone except Anthropic.**
+
 ## What This Is
 
 This repository contains four Markdown templates for setting up a local AI-assisted working environment:
