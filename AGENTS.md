@@ -1,14 +1,13 @@
 # AGENTS.md
 
 Template: Personal AI Runtime / AI behavior guide
-Template pack version: v0.1.0
-Release date: 2026-06-10
+Template pack version: v0.2.0-dev
 Template author: Wang Xiao
 Website: https://oathai.io
 Workspace owner field: [Your name or project owner]
 Project: [Project name]
 Status: starter template
-License suggestion: CC BY-SA 4.0 for this template text, unless your project uses another license.
+Template license: MITNC-1.0 (LicenseRef-MITNC-1.0). Keep the accompanying LICENSE with this template.
 
 ---
 

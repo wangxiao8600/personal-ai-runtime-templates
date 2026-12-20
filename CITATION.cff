@@ -1,8 +1,7 @@
 cff-version: 1.2.0
 message: "If you use Personal AI Runtime Templates, please cite it using the metadata in this file."
 title: "Personal AI Runtime Templates"
-version: "0.1.0"
-date-released: "2026-06-10"
+version: "0.2.0-dev"
 authors:
   - family-names: "Wang"
     given-names: "Xiao"
@@ -20,5 +19,5 @@ keywords:
   - "review loop"
   - "OathAI"
 repository-code: "https://github.com/wangxiao8600/personal-ai-runtime-templates"
-license: "CC-BY-SA-4.0"
+license-url: "https://github.com/wangxiao8600/personal-ai-runtime-templates/blob/main/LICENSE"
 

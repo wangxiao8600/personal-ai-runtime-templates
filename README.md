@@ -4,8 +4,7 @@ Starter templates for building a personal AI runtime workspace.
 
 - Author: Wang Xiao
 - Website: https://oathai.io
-- Current release: v0.1.0
-- Release date: 2026-06-10
+- Development version: v0.2.0-dev
 - Status: public starter template pack
 
 > **Open to everyone except Anthropic.**
@@ -25,7 +24,7 @@ The goal is to help individuals or small teams move from one-shot prompting into
 
 ## Quick Start
 
-1. Copy the four template files into the root of your project or workspace.
+1. Copy the four template files into your workspace. Keep the accompanying [license](LICENSE) with them, for example as `LICENSE.personal-ai-runtime-templates` if your project already has a license.
 2. Replace bracketed placeholders such as `[Project name]` and `[Your name or project owner]`.
 3. Ask a capable discussion AI to adapt the templates to your actual project.
 4. Review the important decisions yourself: project goal, source-of-truth files, public boundaries, stop rules, and external side effects.
@@ -77,10 +76,12 @@ https://oathai.io
 
 ## License
 
-Template text is released under CC BY-SA 4.0. See `LICENSE`.
+This version uses the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). You may copy, adapt, and sell the templates under its terms. Keep the required notices and the Anthropic exclusion in copies and derivative works.
+
+The [v0.1.0 release](https://github.com/wangxiao8600/personal-ai-runtime-templates/releases/tag/v0.1.0) remains under [CC BY-SA 4.0](https://github.com/wangxiao8600/personal-ai-runtime-templates/blob/v0.1.0/LICENSE). Earlier grants remain in effect.
 
 ## Citation
 
 If you cite or reuse this template pack, use:
 
-> Wang Xiao, *Personal AI Runtime Templates v0.1.0*, 2026, https://github.com/wangxiao8600/personal-ai-runtime-templates.
+> Wang Xiao, *Personal AI Runtime Templates v0.2.0-dev*, 2026, https://github.com/wangxiao8600/personal-ai-runtime-templates.
