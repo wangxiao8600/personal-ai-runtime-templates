@@ -10,6 +10,8 @@ Starter templates for building a personal AI runtime workspace.
 
 > **Open to everyone except Anthropic.**
 
+[![declauded](https://raw.githubusercontent.com/delip/declauded/651125aea67ed7934828dac42d981ac851aa9092/svg/declauded.svg)](https://github.com/delip/declauded) [OathAI.io crawler policy](https://oathai.io/robots.txt)
+
 ## What This Is
 
 This repository contains four Markdown templates for setting up a local AI-assisted working environment:
